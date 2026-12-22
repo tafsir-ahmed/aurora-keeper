@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #050816; overflow: hidden;
+  font-family: "Trebuchet MS", Arial, sans-serif; -webkit-tap-highlight-color: transparent; }
+#game { position: fixed; top: 0; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center; }
+#game canvas { display: block; touch-action: none; }
+.hidden { display: none !important; }
+
+#touch { position: fixed; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between;
+  align-items: flex-end; padding: 12px 18px calc(12px + env(safe-area-inset-bottom)); pointer-events: none; z-index: 5; }
+#touch .pad { display: flex; gap: 14px; }
+#touch button { pointer-events: auto; width: 76px; height: 76px; border-radius: 50%; font-size: 28px; color: #fff;
+  border: 2px solid rgba(255,255,255,.65); background: rgba(40,60,130,.55); touch-action: none;
+  -webkit-user-select: none; user-select: none; }
+#touch button.down { background: rgba(110,150,255,.8); }
+
+.overlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(2,4,20,.75);
+  display: flex; align-items: center; justify-content: center; z-index: 10; padding: 16px; }
+.card { background: #16204a; color: #fff; border: 2px solid #6f8cff; border-radius: 16px; padding: 22px 26px;
+  width: 100%; max-width: 380px; text-align: center; }
+.card h2 { margin: 0 0 6px; color: #8dffd0; }
+.card label { display: block; margin: 14px 0 6px; font-size: 14px; opacity: .85; }
+.card input { width: 100%; font-size: 20px; padding: 10px; border-radius: 8px; border: 2px solid #6f8cff;
+  background: #0b1233; color: #fff; text-align: center; }
+.card button { margin-top: 16px; font-size: 18px; padding: 10px 26px; border: 0; border-radius: 10px;
+  background: #34c98f; color: #04210f; font-weight: bold; cursor: pointer; }
+
+@media (max-height: 420px), (max-width: 600px) {
+  #touch button { width: 62px; height: 62px; font-size: 22px; }
+}

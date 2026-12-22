@@ -1,0 +1,471 @@
+AGM Call Counts
+===============
+
+BasePort
+--------
+
+GStatePort
+----------
+       784 IsGStatePort
+
+RasterPort
+----------
+       852 NewImagePort
+         1 NewBitmapPort
+       784 IsRasterPort
+       853 InitClip
+       790 SetDstProfile
+       784 GetImage
+
+DisplayListPort
+---------------
+
+ColorProfile
+------------
+         1 NewRGBProfile
+         1 NewGrayProfile
+       792 NewICCProfile
+        12 GetColorSpaceFamily
+
+ColorSpace
+----------
+      1783 NewBaseColorSpace
+      1849   CachedBaseAGMColorSpace_DefaultCacheHits
+         4 NewCalColorSpace
+       809   CachedCalAGMColorSpace_Misses
+     15154 GetFamily
+        60 GetProfile
+     28752 NumColorComponents
+        12 ColorSpaceEqual
+
+ColorSpaceList
+--------------
+
+PaintServer
+-----------
+      2287 NewConstantServer
+      2146   NewConstantServer_Hits
+       141   NewConstantServer_Misses
+         3 NewAxialShadingServer
+        13 NewGradientServer
+       503 NewImageServer
+     15828 PaintServerGetType
+     14370 PaintServerGetColorSpace
+     14370 GetConstantColorValues
+
+Function
+--------
+        29 NewFunctionList
+        14 NewInterpFunction
+
+Image
+-----
+       475 NewImage
+       784 ImageGetColorSpace
+       210 ImagePeekBaseAddr
+       210 ImageGetByteWidth
+       210 ImageGetBitsPerPixel
+
+ImageList
+---------
+
+VirtualImage
+------------
+
+AGMUtils
+---------
+        13 AGMUtils_AGMGradientNew
+       143 AGMUtils_AGMGradientSetColorStop
+        13 AGMUtils_AGMGradientRelease
+
+AGMPath
+-------
+      2687 AGMPath_NewPath
+      1050 AGMPath_NewTextPath
+       342 AGMPath_GetPathData
+         6 AGMPath_Subtract
+         4 AGMPath_InPath
+         6 PathPlanarizer_ctor
+        54   PathPlanarizer_alloc
+        54   PathPlanarizer_allocBytes       110592
+
+Obsoleted PortOptions
+------------
+
+AGM Internal
+------------
+      2187 Mark
+             Mark_PaintServerType:
+      1669     Mark_ConstantColor
+       503     Mark_ImagePaintServer
+        15     Mark_AxialShadingPaintServer
+             Mark_Alpha_PaintServerType:
+             Mark_ShapeServerType:
+      1693     Mark_shape_PathPoints
+       446     Mark_shape_Mask
+             Mark_Attributes:
+       446     Mark_NonLinearBlending
+      1671   Mark_TryBlitted_Color
+      1349     Mark_TryBlitted_ColorMarker_OK
+       127       RasterRGB32Marker_TryConstColorMaskBlit_4bitMaskPixels         6513
+      5068         RasterRGB32Marker_TryConstColorMaskBlit_DestPixelsWritten         5068
+       923       RasterRGB32Marker_BlendConstantRect_Pixels      3612133
+    108471       RasterRGB32Marker_BlendConstantNonRect_Pixels      1806627
+       322     Mark_TryBlitted_ColorMarker_Failed
+       838   Mark_Using_YLoop
+     13014     Mark_Total_Y_Scanlines        13014
+     13014     ShapeServer_GetPaint_Pixels       864308
+     13014     ColorServer_GetPaint_Pixels       864308
+     26028     Mark_MergeAlphaData
+     13014     Mark_Total_X_Pixels       864308
+       853 RasterSurface_ctor_Area    284440353
+      3112 Fill_BuildRun
+      3112 DQReduce
+      3112   DQReduce1
+       376   DQReduce2
+       376   DQReduce3Fill
+      1669 ConstantColorServer_SetupPaint
+      1163   ConstantColorServer_SetupPaint_Hits
+       506   ConstantColorServer_SetupPaint_Misses
+         6 GetConvertImageProc
+         6   GetConvertImageProc_FastTransform
+         4   FindXform_Hits
+         2   FindXform_Misses
+         6   ACEConvertGeneral            6
+         6   ACEConvertGeneral_Calls
+         6   ACEConvertGeneral_RGBtoRGB            6
+      1679 RasterPaintServer
+       518   RasterPaintServer_Misses
+       150 InterpFunction
+      3840   InterpFunction_ApplyFunction
+       138   InterpFunction_FunctionProc
+       130     InterpFunction_FunctionProc_FastCase
+       110     InterpFunction_FunctionProc_Hits
+        20     InterpFunction_FunctionProc_Misses
+       741   RasterTextPaintServer_GetTextImage
+       294   RasterTextPaintServer_ImageIsEmpty
+       447   RasterTextPaintServer_ImageBounds       612571
+        15 Shading_UpdateFunctionTable
+        15   Shading_UpdateFunctionTable_Misses_tableSize        53760
+       506 ConvertColorSetupCache_Find
+       190   ConvertColorSetupCache_Hits
+       316   ConvertColorSetupCache_Misses
+         6 GStateColorOptions_NOP
+      1208   GStateColorOptions_Hits
+         2   GStateColorOptions_Misses
+       834 ConvertColorSetup
+      4135 ColorSpace_Clone
+        15 Axial_SetupShading
+        15 Shading_SetupPaint
+      3112 RasterPathPointsPaintServer_ctor
+      3112 RasterPathPointsPaintServer_SetupPaint
+     33373   GetRasterSegAAType2
+     13991     GetRasterSegAAType2_Decode
+       875   RasterPathPointsPaintServer_BeginPaint
+       308     AAType2_BeginPaint
+         7     AAType2Rect_BeginPaint
+      3853 RasterPathPaintServer_Create
+       741   RasterPathPaintServer_Create_PathText
+      3112   RasterPathPaintServer_Create_PathPoints
+      1365     RasterPathPaintServer_Create_PathPoints_ConvertToTAGMRun
+        57       RasterPathPaintServer_Create_PathPoints_ConvertToTAGMRun_Compacted
+      2998 IntersectPathPaintServers
+        48   IntersectPathPaintServers_BinOpCreated
+      1772 PathPoints_ctor
+        69 PathPointsFixedStorage_ctor
+      1772   PathPoints_ctor_copied
+         6 PathBinOp_ctor
+      2866 TAGMRun_ctor
+        57   TAGMRun_TotalStorageAllocated       218235
+        57     TAGMRun_TotalStorageUsed       129916
+        57   TAGMRun_TotalNumOverFlow            0
+      1155   ChunkAlloc_PageOverflowMiss            0
+     12710 RasterMarkerBlendProcs_BlendColor       831780
+      1536 RasterARGBColorMarker_BlendRowColorAlpha        40430
+      7587 RasterBlendColorMarker_BlendRowColor       192295
+      7587   RasterBlendColorMarker_BlendRowColor_3DestComps       192295
+        25 RasterRGB24Marker_BlendRowColor         1171
+     11149 RasterRGB32Marker_BlendRowColor       790179
+      2959 PointsBuffer_ctor
+      2100   PointsBuffer_ctor_zeroElements
+       858   SharedPointsBuffer_Hits
+         1   SharedPointsBuffer_Misses
+       989 GraphixMarkingPort_DrawGroupFromCache
+       989   GraphixMarkingPort_DrawGroupFromCache_false
+      3183 AGMRunBase_new      3670860
+      3111   RunCacheHits
+        72   RunCacheMisses
+        72   RunCacheMissTotalSize       485196
+
+AGM Graphics
+------------
+      3643 GraphicLeaf_ctor       262296
+      3643 GraphicLeaf_dtor_totalPaths         3643
+       452     GraphicLeaf_dtor_extended_ColorPaintCTM
+
+AGM Internal Vector
+-------------------
+
+AGM Port Options in Mark
+------------------------
+Options: 0x00000000, count: 503
+Options: 0x00000002, count: 315
+Options: 0x20912017, count: 973
+Options: 0x00112017, count: 396
+
+Graphic Group optimizations
+------------
+      1382 GraphicGroup_Ctor_Clip
+         3 GraphicGroup_Ctor_TG
+         3   GraphicGroup_CtorNonKnockout
+      1382   GraphicGroup_CtorInheritKnockout
+      6487 GraphicGroup_UpdateOptimizations
+      6487   GraphicGroup_HasSimpleMarking
+      1379   GraphicGroup_CanIgnoreKnockout
+
+AGMStrokeParameters
+-------
+
+AGM Graphic Cache
+-----------------
+      2484 GraphixRasterPort_DrawOnePath
+      1702   GraphixRasterPort_StaleColor
+      2431   GraphixRasterPort_StaleFillReduction
+        53   GraphixRasterPort_StaleStrokeReduction
+
+All counters
+------------
+CTTAG:PathPoints_OptimizePath:3839
+CTTAG:PathPoints_OptimizePath_stackBufs:3839
+CTTAG:OptimizePath_points_saved:6:12
+CTTAG:InterpFunction_FunctionProc_Misses:20
+CTTAG:InterpFunction_FunctionProc_Hits:110
+CTTAG:InterpFunction_FunctionProc_FastCase:130
+CTTAG:InterpFunction_FunctionProc:138
+CTTAG:InterpFunction_ApplyFunction:3840
+CTTAG:InterpFunction:150
+CTTAG:ColorSpace_Clone:4135
+CTTAG:CachedFunctionList_Misses:3
+CTTAG:CachedFunctionList_Hits:13
+CTTAG:CachedCalAGMColorSpace_Misses:809
+CTTAG:CachedCalAGMColorSpace:809
+CTTAG:CachedBaseAGMColorSpace_DefaultCacheHits:1849
+CTTAG:PathPoints_ctor_copied:1772
+CTTAG:PathPointsFixedStorageNoTypes_ctor:5227
+CTTAG:PathPointsFixedStorage_ctor:69
+CTTAG:PathPoints_ctor:1772
+CTTAG:PathBinOp_ctor:6
+CTTAG:SimplifyPathMatrix:2580
+CTTAG:AGMRenderOptions_SetLinearizationGamma:6
+CTTAG:AGMRenderOptions_GetWireFrame:6
+CTTAG:AGMRenderOptions_SetVisibility:6
+CTTAG:AGMRenderOptions_SetColorConvertOptions:6
+CTTAG:AGMRunBase_delete:3183
+CTTAG:AGMRunBase_delete_hit_min:3112
+CTTAG:AGMRunBase_delete_miss_big:71
+CTTAG:GetGlyphImage_maskBufPooled256:97
+CTTAG:GetGlyphImage_maskBufPooled16:69
+CTTAG:GetGlyphImage_maskBufNotPooled:281
+CTTAG:AcrobatFillToStroke_rejectLineWidth:6
+CTTAG:AcrobatFillToStroke_rejectColor:917
+CTTAG:AcrobatFillToStroke_rejectPathType:741
+CTTAG:AcrobatFillToStroke:1664
+CTTAG:StrokeReduce_StrokeAdjustFalse:53
+CTTAG:ClassifyPointTypes_kMT_LT_LT_LT_CP:3194
+CTTAG:ClassifyPointTypes_kPathPointsUndef:651
+CTTAG:FunctionTable_ctor:30
+CTTAG:CachedStrokeParams_hits:67
+CTTAG:CachedStrokeParams_misses:2
+CTTAG:CachedConstantPaintServer_hits:1520
+CTTAG:CachedConstantPaintServer_misses:16
+CTTAG:CachedNChannelColorSpace_misses:1
+CTTAG:CachedNChannelColorSpace_hits:789
+CTTAG:CachedNChannelColorSpace:790
+CTTAG:CachedColorSpaceList_Misses:1
+CTTAG:CachedColorSpaceList_Hits:789
+CTTAG:RasterInsertFunctionTable:15
+CTTAG:RasterFindFunctionTable:15
+CTTAG:NewInterpFunction:14
+CTTAG:NewFunctionList:29
+CTTAG:GraphicGroup_CanIgnoreKnockout:1379
+CTTAG:GraphicGroup_HasSimpleMarking:6487
+CTTAG:GraphicGroup_CtorInheritKnockout:1382
+CTTAG:GraphicGroup_CtorNonKnockout:3
+CTTAG:GraphicGroup_Ctor_TG:3
+CTTAG:GraphicGroup_Ctor_Clip:1382
+CTTAG:GraphicGroup_IsUselessClip_misses_rect:704
+CTTAG:GraphicGroup_IsUselessClip_hits_rect:669
+CTTAG:GraphicGroup_IsUselessClip:1373
+CTTAG:GraphicGroup_UpdateOptimizations:6487
+CTTAG:GraphicGroup_AppendGraphic:5451
+CTTAG:SharedPointsBuffer_Misses:1
+CTTAG:SharedPointsBuffer_Hits:858
+CTTAG:PointsBuffer_ctor_zeroElements:2100
+CTTAG:PointsBuffer_ctor:2959
+CTTAG:GraphixMarkingPort_DrawGroupFromCache_false:989
+CTTAG:GraphixMarkingPort_DrawGroupFromCache:989
+CTTAG:GraphixMarkingPort_StartGroup_culled:242
+CTTAG:GraphicLeaf_dtor_extended_ColorPaintCTM:452
+CTTAG:GraphicLeaf_dtor_totalPaths:3643:3643
+CTTAG:GraphicLeaf_ctor:3643:262296
+CTTAG:AGMGraphicMetadata_GetMetadataDict:2264
+CTTAG:AGMGraphicMetadata_GetType:2264
+CTTAG:AGMGraphicMetadata_NewDict:1728
+CTTAG:AGMGraphicGroup_GetGroupMatrix:48
+CTTAG:AGMGraphicGroup_IterateGraphics:211
+CTTAG:AGMGraphicGroup_AppendGraphicPathPoints:1152
+CTTAG:AGMGraphicGroup_AppendGraphic:5678
+CTTAG:AGMGraphicGroup_NewGroup:1385
+CTTAG:AGMGraphic_GetUserData:17873
+CTTAG:AGMGraphic_SetUserData:1810
+CTTAG:AGMGraphic_SetUserDataCallbackProc:2
+CTTAG:AGMGraphic_GetVisibility:5007
+CTTAG:AGMGraphic_GetBoundingBox:4341
+CTTAG:AGMGraphic_SetAlpha:503
+CTTAG:AGMGraphic_GetColorServer:14380
+CTTAG:AGMGraphic_SetRenderIntent:6
+CTTAG:AGMGraphic_SetUnderColorRemoval:6
+CTTAG:AGMGraphic_SetBlackGeneration:6
+CTTAG:AGMGraphic_GetGraphicType:52844
+CTTAG:AGMGraphic_NewAGMFullGraphic:1198
+CTTAG:AGMGraphic_NewAGMGraphic:856
+CTTAG:AGMRunBase_new:3183:3670860
+CTTAG:RunCacheHits:3111
+CTTAG:RunCacheMisses:72
+CTTAG:RunCacheMissTotalSize:72:485196
+CTTAG:RasterBlendColorMarker_BlendRowColor:7587:192295
+CTTAG:RasterBlendColorMarker_BlendRowColor_3DestComps:7587:192295
+CTTAG:RasterRGB32Marker_BlendConstantNonRect_Pixels:108471:1806627
+CTTAG:RasterRGB32Marker_BlendConstantRect_Pixels:923:3612133
+CTTAG:RasterRGB32Marker_TryConstColorMaskBlit_DestPixelsWritten:5068:5068
+CTTAG:RasterRGB32Marker_TryConstColorMaskBlit_4bitMaskPixels:127:6513
+CTTAG:RasterRGB32Marker_BlendRowColor:11149:790179
+CTTAG:RasterRGB24Marker_BlendRowColor:25:1171
+CTTAG:RasterARGBColorMarker_BlendRowColorAlpha:1536:40430
+CTTAG:RasterMarkerBlendProcs_BlendColor:12710:831780
+CTTAG:ChunkAlloc_PageOverflowMiss:1155
+CTTAG:RasterPathPointsPaintServer_BeginPaint:875
+CTTAG:AAType2Rect_BeginPaint:7
+CTTAG:AAType2_BeginPaint:308
+CTTAG:GetRasterSegAAType2_Decode:13991
+CTTAG:GetRasterSegAAType2:33373
+CTTAG:RasterPathPaintServer_Create:3853
+CTTAG:RasterPathPaintServer_Create_PathText:741
+CTTAG:RasterPathPaintServer_Create_PathPoints:3112
+CTTAG:RasterPathPaintServer_Create_PathPoints_ConvertToTAGMRun:1365
+CTTAG:RasterPathPaintServer_Create_PathPoints_ConvertToTAGMRun_Compacted:57
+CTTAG:RasterPathPointsPaintServer_SetupPaint:3112
+CTTAG:RasterPathPointsPaintServer_ctor:3112
+CTTAG:IntersectPathPaintServers_BinOpCreated:48
+CTTAG:IntersectPathPaintServers:2998
+CTTAG:Shading_UpdateFunctionTable_Misses_tableSize:15:53760
+CTTAG:Shading_UpdateFunctionTable:15
+CTTAG:Shading_SetupPaint:15
+CTTAG:SetDstProfile:790
+CTTAG:RasterSurface_ctor_Area:853:284440353
+CTTAG:RasterPaintServer_Misses:518
+CTTAG:RasterPaintServer:1679
+CTTAG:PathPlanarizer_allocBytes:54:110592
+CTTAG:PathPlanarizer_alloc:54
+CTTAG:PathPlanarizer_ctor:6
+CTTAG:PaintServerGetType:15828
+CTTAG:PaintServerGetColorSpace:14370
+CTTAG:NumColorComponents:28752
+CTTAG:NewRGBProfile:1
+CTTAG:NewRenderOptions:6
+CTTAG:NewImageServer:503
+CTTAG:NewImagePort:852
+CTTAG:NewImage:475
+CTTAG:NewICCProfile:792
+CTTAG:NewGrayProfile:1
+CTTAG:NewGradientServer:13
+CTTAG:NewConstantServer_Misses:141
+CTTAG:NewConstantServer_Hits:2146
+CTTAG:NewConstantServer:2287
+CTTAG:NewCalColorSpace:4
+CTTAG:NewBitmapPort:1
+CTTAG:NewBaseColorSpace:1783
+CTTAG:NewAxialShadingServer:3
+CTTAG:ColorServer_GetPaint_Pixels:13014:864308
+CTTAG:ShapeServer_GetPaint_Pixels:13014:864308
+CTTAG:RasterImagePaintServer_TryBlit:2
+CTTAG:Mark_Using_YLoop:838
+CTTAG:Mark_TryBlitted_ColorMarker_Failed:322
+CTTAG:Mark_TryBlitted_ColorMarker_OK:1349
+CTTAG:Mark_TryBlitted_Color:1671
+CTTAG:Mark_Total_Y_Scanlines:13014:13014
+CTTAG:Mark_Total_X_Pixels:13014:864308
+CTTAG:Mark_NonLinearBlending:446
+CTTAG:Mark_MergeAlphaData:26028
+CTTAG:Mark_shape_Mask:446
+CTTAG:Mark_shape_PathPoints:1693
+CTTAG:Mark_AxialShadingPaintServer_GetPaint_Pixels:420:60944
+CTTAG:Mark_ImagePaintServer_GetPaint_Pixels:9007:204309
+CTTAG:Mark_ConstantColor_GetPaint_Pixels:3587:599055
+CTTAG:Mark_AxialShadingPaintServer:15
+CTTAG:Mark_ImagePaintServer:503
+CTTAG:Mark_ConstantColor:1669
+CTTAG:Mark:2187
+CTTAG:IsRasterPort:784
+CTTAG:IsGStatePort:784
+CTTAG:RasterTextPaintServer_ImageIsEmpty:294
+CTTAG:RasterTextPaintServer_ImageBounds:447:612571
+CTTAG:RasterTextPaintServer_GetTextImage:741
+CTTAG:InitClip:853
+CTTAG:ImagePeekBaseAddr:210
+CTTAG:ImageGetColorSpace:784
+CTTAG:ImageGetByteWidth:210
+CTTAG:ImageGetBitsPerPixel:210
+CTTAG:GStateColorOptions_Misses:2
+CTTAG:GStateColorOptions_Hits:1208
+CTTAG:GStateColorOptions_NOP:6
+CTTAG:GetProfile:60
+CTTAG:GetImage:784
+CTTAG:GetFamily:15154
+CTTAG:GetConvertImageProc_FastTransform:6
+CTTAG:GetConvertImageProc:6
+CTTAG:GetConstantColorValues:14370
+CTTAG:GetColorSpaceFamily:12
+CTTAG:GraphixRasterPort_StaleStrokeReduction:53
+CTTAG:GraphixRasterPort_StaleFillReduction:2431
+CTTAG:GraphixRasterPort_StaleColor:1702
+CTTAG:GraphixRasterPort_SameColorHit:782
+CTTAG:GraphixRasterPort_Draw_culledPath:29
+CTTAG:GraphixRasterPort_DrawOnePath:2484
+CTTAG:GraphixRasterPort_DrawGraphicInternal_culledLeaf:65
+CTTAG:GraphixRasterPort_DrawGraphicInternal_batchLeaf:847
+CTTAG:GraphixRasterPort_DrawGraphicInternal:1731
+CTTAG:GraphixRasterPort_GetMarkedBounds:11
+CTTAG:FindXform_Misses:2
+CTTAG:FindXform_Hits:4
+CTTAG:Fill_BuildRun:3112
+CTTAG:DQReduce3Fill:376
+CTTAG:DQReduce2:376
+CTTAG:DQReduce1:3112
+CTTAG:DQReduce:3112
+CTTAG:ConvertColorSetupCache_Misses:316
+CTTAG:ConvertColorSetupCache_Hits:190
+CTTAG:ConvertColorSetupCache_Find:506
+CTTAG:ConvertColorSetup:834
+CTTAG:ConstantColorServer_SetupPaint_Misses:506
+CTTAG:ConstantColorServer_SetupPaint_Hits:1163
+CTTAG:ConstantColorServer_SetupPaint:1669
+CTTAG:ColorSpaceEqual:12
+CTTAG:BEER_Hit_Path:1160
+CTTAG:BEER_Hit_Leaf:8
+CTTAG:Axial_SetupShading:15
+CTTAG:AGMUtils_AGMGradientSetColorStop:143
+CTTAG:AGMUtils_AGMGradientRelease:13
+CTTAG:AGMUtils_AGMGradientNew:13
+CTTAG:TAGMRun_TotalNumOverFlow:57
+CTTAG:TAGMRun_TotalStorageUsed:57:129916
+CTTAG:TAGMRun_TotalStorageAllocated:57:218235
+CTTAG:TAGMRun_ctor:2866
+CTTAG:AGMPath_InPath:4
+CTTAG:AGMPath_Subtract:6
+CTTAG:AGMPath_GetPathData:342
+CTTAG:AGMPath_NewTextPath:1050
+CTTAG:AGMPath_NewPath:2687
+CTTAG:ACEConvertGeneral_RGBtoRGB:6:6
+CTTAG:ACEConvertGeneral_Calls:6
+CTTAG:ACEConvertGeneral:6:6

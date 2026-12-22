@@ -1,0 +1,318 @@
+
+
+*** AGM shutting down ***
+                                                                        Total      Total      Total        Now  HighWater      Total        Now       High      Total        Now
+                                                              Tag      #Alloc   #Realloc      #Free     #Alloc     #Alloc    AllocKB    AllocKB    WaterKB    AvgSize    AvgSize
+                                                        AVGlobals           1          0          1          0          1          0          0          0        104          0
+                                                        PMGlobals           1          0          1          0          1          0          0          0         20          0
+                                                   StitchFunction*         13          0         13          0          3          1          0          0         60          0
+                                                  InterpCache_Tag+         40          0         40          0         40         33          0         33        835          0
+                                                      InterpCache           1          0          1          0          1          0          0          0        136          0
+                                                 InterpCacheEntry          20          0         20          0         20          1          0          1         64          0
+                                                   InterpFunction*        150          0        150          0         36          8          0          2         56          0
+                                          FunctionListCache::Impl           1          0          1          0          1          0          0          0         12          0
+                                                     FunctionList*         55          0         55          0          7          2          0          0         36          0
+                                                  FunctionElement*        155          0        155          0         37          4          0          1         24          0
+                                                FunctionTableData+         15          0         15          0         15        210          0        211      14336          0
+                                             StitchFunctionBuffer+         26          0         26          0          2          1          0          0         58          0
+                                          ShadingAxialPaintServer*         16          0         16          0          1          3          0          0        212          0
+                                                    FunctionTable*         30          0         30          0         16         10          0          5        340          0
+                                                   XformCacheNode           2          0          2          0          2          0          0          0         20          0
+                                                  TriageTablePool*        851          0        851          0          2        126          0          0        152          0
+                                             TriageTableStatePool*       1840          0       1840          0          6         79          0          0         44          0
+                                                TextMaskBuffer256*         97          0         97          0          1         26          0          0        272          0
+                                                 TextMaskBuffer16*         69          0         69          0          1          2          0          0         32          0
+                                                   TextMaskBuffer*        281          0        281          0          1          4          0          0         16          0
+                                          StrokeParamsCache::Impl           1          0          1          0          1          0          0          0         12          0
+                                                     StrokeParams*        923          0        923          0          4         79          0          0         88          0
+                                                           AGMRun          72          0         72          0          2        474          0         38       6739          0
+                                               TAGMRun32SmallPool*       1444          0       1444          0          2         73          0          0         52          0
+                                               TAGMRun16SmallPool*       1308          0       1308          0          5         56          0          0         44          0
+                                                       RasterPort*        853          0        853          0          3        586          0          2        704          0
+                                                    RasterSurface*        853          0        853          0          3        250          0          1        300          0
+                                           RasterBinOpPaintServer*         48          0         48          0          1          6          0          0        128          0
+                                      RasterPathPointsPaintServer*       3112          0       3112          0          1        511          0          0        168          0
+                                            RasterMaskPaintServer*        447          0        447          0          1         44          0          0        100          0
+                                           RasterPaintServerCache           1          0          1          0          1          1          0          1        512          0
+                                         RasterShadingPaintServer*         15          0         15          0          1         18          0          1       1236          0
+                                        RasterConstantPaintServer*       1161          0       1161          0          2         59          0          0         52          0
+                                                 RasterARGBMarker*         63          0         63          0          1          5          0          0         84          0
+                                                RasterRGB32Marker*        789          0        789          0          3         65          0          0         84          0
+                                                RasterRGB24Marker*          1          0          1          0          1          0          0          0         84          0
+                                                RasterAlphaMarker*        853          0        853          0          3         47          0          0         56          0
+                                    RasterDevicePathPaintServer32*       1444          0       1444          0          2        102          0          0         72          0
+                                    RasterDevicePathPaintServer16*       1365          0       1365          0          5         96          0          0         72          0
+                                                    PathPointData        1772          0       1772          0          5        237          0          1        137          0
+                                                  PMPathAllocator*         54          0         54          0          9        108          0         18       2048          0
+                                                PathCompoundPaint*          6          0          6          0          1          0          0          0         24          0
+                                                    PathLeafPaint*         12          0         12          0          2          0          0          0         20          0
+                                                         PathText*       2100          0       2100          0        526        386          0         97        188          0
+                                                        PathBinOp*          6          0          6          0          1          0          0          0         72          0
+                                               PathPoints6NoTypes*       5227          0       5227          0       1337        551          0        142        108          0
+                                                      PathPoints6*         69          0         69          0          3          9          0          0        132          0
+                                                       PathPoints*       1772          0       1772          0          5        104          0          0         60          0
+                                           RasterImagePaintServer*        503          0        503          0          1        208          0          0        424          0
+                                                 ImagePaintServer*        503          0        503          0          1         49          0          0        100          0
+                                                            Image*        477          0        477          0        108         48          0         11        104          0
+                                          GStateColorOptionsCache           1          0          1          0          1          0          0          0         12          0
+                                                      UCRTableBuf+          1          0          1          0          1          1          0          1        512          0
+                                                       BGTableBuf+          2          0          2          0          2          1          0          1        256          0
+                                               GStateColorOptions*          3          0          3          0          3          0          0          0         64          0
+                                                     RasterGState*        853          0        853          0          1        303          0          0        364          0
+                                           GraphixRasterPortGroup*       1840          0       1840          0          6        316          0          1        176          0
+                                         ExtendedGraphicLeafBatch*         80          0         80          0         40          8          0          4         96          0
+                                     ExtendedGraphicLeafOneMatrix*        452          0        452          0          1         16          0          0         36          0
+                                              GraphicMetadataDict*       1728          0       1728          0        864        162          0         81         96          0
+                                                     GraphicGroup*       1385          0       1385          0        690        233          0        116        172          0
+                                                  GraphicLeafCtor*       3643          0       3643          0       1285        925          0        328        260          0
+                                                        BatchInfo*       1379          0       1379          0          8         81          0          0         60          0
+                                      ConvertColorSetupCache_Impl*        853          0        853          0          3         10          0          0         12          0
+                                                 FullColorConvert*        316          0        316          0          6         98          0          2        316          0
+                                                 ColorConvertInfo*        316          0        316          0          6        190          0          4        616          0
+                                   ConstantPaintServerCache::Impl           1          0          1          0          1          0          0          0         12          0
+                                              ConstantPaintServer*       1677          0       1677          0         31        111          0          2         68          0
+                                                    GradientColor+        572          0        572          0         23          9          0          0         16          0
+                                                   ColorLinearize           6          0          6          0          2         11          0          4       1808          0
+                                                   TextMaskBuffer         281          0        281          0          1       2363          0         40       8611          0
+                                                      TAGMRunBase         114          0        114          0          2        340          0         50       3054          0
+                                        ColorSpaceListCache::Impl           1          0          1          0          1          0          0          0         12          0
+                                                 NChannelDefCache           1          0          1          0          1          0          0          0         28          0
+                                         CalColorSpaceCache::Impl           1          0          1          0          1          0          0          0         12          0
+                                    NChannelColorSpaceCache::Impl           1          0          1          0          1          0          0          0         12          0
+                                              ColorConvertOptions*       1725          0       1725          0         11        175          0          1        104          0
+                                               ColorSpaceNChannel*          1          0          1          0          1          0          0          0        332          0
+                                                       ColorSpace*        842          0        842          0         74         69          0          6         84          0
+                                                   ColorSpaceList*        790          0        790          0          2         28          0          0         36          0
+                                                ColorSpaceElement*        790          0        790          0          2         19          0          0         24          0
+                                           ColorProfileDataBuffer+          2          0          2          0          2          0          0          0         50          0
+                                                         ColorMgr           1          0          1          0          1          0          0          0         80          0
+                                                       XformCache           1          0          1          0          1          0          0          0         16          0
+                                                      ChangedArea*       1705          0       1705          0          4         67          0          0         40          0
+                                                       WClBckData           1          0          1          0          1          0          0          0         20          0
+                                        TAGMMemoryBuffer<BRVUns8>+        160          0        160          0         41         11          0          3         70          0
+                                                     BIBContainer       14064          0      14064          0       3013       1373          0        295        100          0
+                                                      AGMGradient          13          0         13          0          1          1          0          0         52          0
+                                                 SharedBezierPath*       2959          0       2959          0        526        266          0         47         92          0
+                                              ConstantServerCache           1          0          1          0          1          0          0          0        100          0
+                                                     RasterMarker           1          0          1          0          1          0          0          0        212          0
+                                                  AGMImageBIBImpl          30          0         30          0          1          0          0          0         12          0
+                                                  DictionaryEntry*       1736          0       1736          0        437         61          0         15         36          0
+                                                       Dictionary*       6030          0       6030          0        436        141          0         10         24          0
+                                        AGMGraphicIteratorBIBImpl         217          0        217          0          1         30          0          0        140          0
+                                                 AGMXformInfoBase           8          0          8          0          4          0          0          0         48          0
+                                                    AGMACEProfile         794          0        794          0         41          6          0          0          8          0
+                                                  AGMACETransform           4          0          4          0          3          0          0          0          8          0
+                                           AGMColorProfileBIBImpl         794          0        794          0         41         65          0          3         84          0
+                                                      TriageTable+         16          0         16          0          2          1          0          0         70          0
+                                                 VisibilityLookup+         12          0         12          0          5        768          0        321      65535          0
+                                                      GraphixPort         853          0        853          0          3        663          0          2        796          0
+                                                    RenderOptions         859          0        859          0          6         64          0          0         76          0
+                                               AGMFunctionBIBImpl         326          0        326          0         78          7          0          2         22          0
+                                              CAGMMemory_untagged        1159          0       1159          0          7     108299          0       1130      95684          0
+
+BIBCurAlloc: 0 KB, BIBHighWaterAlloc: 0 KB
+
+CAGMMemory CurAlloc: 4194304 KB, CAGMMemory HighWaterAlloc: 2024 KB
+
+"+" indicates tag is a TBIBSharedBuffer or TBIBMemoryBuffer
+"*" indicates tag is pooled
+
+
+*** Allocation Pools ***
+
+                                                        Pool Name   ElemSize    MaxFree    #Allocs      #Hits  %Hits  HighWater      #Free #Discarded     #Flush
+                                                          ImageGE        160         16          0          0   0.00          0          0          0          2
+                                         GraphixAdvancedPortGroup        148         32          0          0   0.00          0          0          0          2
+                                               AdvancedGPUContext        220         32          0          0   0.00          0          0          0          2
+                                        ColorConvGStateStackEntry        156          0          0          0   0.00          0          0          0          2
+                                       AVTextComplexityRecordList         24         50          0          0   0.00          0          0          0          2
+                                           AVTextComplexityRecord         12         50          0          0   0.00          0          0          0          2
+                                                  AVPathStructure          8          8          0          0   0.00          0          0          0          2
+                                                      AVArrayPath         84          0          0          0   0.00          0          0          0          2
+                                          gAVStackNodePool_IPaint         16          8          0          0   0.00          0          0          0          2
+                             gAVStackNodePool_AVTextClipGroupNode         16          8          0          0   0.00          0          0          0          2
+                                    gAVStackNodePool_AVNodeServer         20          8          0          0   0.00          0          0          0          2
+                                               gAVStackNodePool_x         16          8          0          0   0.00          0          0          0          2
+                                   gAVStackNodePool_unsigned_char         16          8          0          0   0.00          0          0          0          2
+                                          AVStackNode_AVGroupNode         16          8          0          0   0.00          0          0          0          2
+                                             AVStackNode_TPlnrMap         16          8          0          0   0.00          0          0          0          2
+                                                 AVStackNode_bool         16          8          0          0   0.00          0          0          0          2
+                            AVFastStack<IColorSpace>::AVStackNode         16         50          0          0   0.00          0          0          0          2
+                      AVFastStack<AVDrawStreamItem*>::AVStackNode         16         50          0          0   0.00          0          0          0          2
+                       AVFastStack<BRVRealCoordRect>::AVStackNode         28         50          0          0   0.00          0          0          0          2
+                                       AVDrawStreamCloseDictGroup         12         10          0          0   0.00          0          0          0          2
+                                        AVDrawStreamOpenDictGroup         20         10          0          0   0.00          0          0          0          2
+                                    AVDrawStreamOpenTextClipGroup         20         20          0          0   0.00          0          0          0          2
+                                      AVDrawStreamCloseAlphaGroup          8         20          0          0   0.00          0          0          0          2
+                                       AVDrawStreamCloseClipGroup          4         20          0          0   0.00          0          0          0          2
+                                    AVDrawStreamOpenPathClipGroup         12         20          0          0   0.00          0          0          0          2
+                                       AVDrawStreamOpenAlphaGroup         40         20          0          0   0.00          0          0          0          2
+                                           AVDrawStreamTextObject         64         30          0          0   0.00          0          0          0          2
+                                               AVDrawStreamObject         56         50          0          0   0.00          0          0          0          2
+                                             AVAGMColorCompositor        144          0          0          0   0.00          0          0          0          2
+ AVFastStack<AVAGMColorCompositor::CompositorState*>::AVStackNode         16         50          0          0   0.00          0          0          0          2
+                            AVAGMColorCompositor::CompositorState        228         50          0          0   0.00          0          0          0          2
+                                              AVPathClipGroupNode         48          0          0          0   0.00          0          0          0          2
+                                                 AVStrokeLeafNode         92          0          0          0   0.00          0          0          0          2
+                                                       AVLeafNode         48          0          0          0   0.00          0          0          0          2
+                                               AVConstAlphaServer         24          0          0          0   0.00          0          0          0          2
+                                               AVConstColorServer        148          0          0          0   0.00          0          0          0          2
+                                                   StitchFunction         60          0         13         12  92.31          3         13          0          2
+                                          Sampled2DLinearFunction         64          0          0          0   0.00          0          0          0          2
+                                           Sampled2DCubicFunction         68          0          0          0   0.00          0          0          0          2
+                                                Sampled1DFunction         68          0          0          0   0.00          0          0          0          2
+                                                  SampledFunction         64          0          0          0   0.00          0          0          0          2
+                                         PerceptualInterpFunction        128          0          0          0   0.00          0          0          0          2
+                                                       PCFunction         44          0          0          0   0.00          0          0          0          2
+                                                   InterpFunction         56          0        150        146  97.33         36        150          3          2
+                                                     FunctionList         36          0         55         54  98.18          7         55          0          2
+                                                  FunctionElement         24          0        155        151  97.42         37        155          3          2
+                                                         Function         40          0          0          0   0.00          0          0          0          2
+                                            FunctionMeshFlattener         52         16          0          0   0.00          0          0          0          2
+                                        ShadingLatticePaintServer        184          0          0          0   0.00          0          0          0          2
+                                           ShadingFreePaintServer        180          0          0          0   0.00          0          0          0          2
+                               ShadingConcentricRadialPaintServer        188          0          0          0   0.00          0          0          0          2
+                                   ShadingOffsetRadialPaintServer        192          0          0          0   0.00          0          0          0          2
+                                          ShadingPatchPaintServer        188          0          0          0   0.00          0          0          0          2
+                                       ShadingFunctionPaintServer        184          0          0          0   0.00          0          0          0          2
+                                          ShadingAxialPaintServer        212          0         16         15  93.75          1         16          0          2
+                                                    FunctionTable        340         16         30         14  46.67         16         30          0          2
+                                              TriangleMeshVBO_OGL         60          0          0          0   0.00          0          0          0          2
+                                             GeometryCache_NVPRGL         64          0          0          0   0.00          0          0          0          2
+                                   GeometryCache_CubicThinStroker         76          0          0          0   0.00          0          0          0          2
+                                                 TriangleMesh_OGL         56          0          0          0   0.00          0          0          0          2
+                                                TriangleEmptyMesh         20          0          0          0   0.00          0          0          0          2
+                                                  TriageTablePool        152         32        851        849  99.76          2        851          0          2
+                                             TriageTableStatePool         44         32       1840       1834  99.67          6       1840          0          2
+                                                TextMaskBuffer256        272          0         97         96  98.97          1         97          0          2
+                                                 TextMaskBuffer16         32          0         69         68  98.55          1         69          0          2
+                                                   TextMaskBuffer         16          0        281        280  99.64          1        281          0          2
+                                                     StrokeParams         88          0        923        922  99.89          4        923          0          2
+                                               TAGMRun32LargePool        156          0          0          0   0.00          0          0          0          2
+                                               TAGMRun32SmallPool         52          0       1444       1443  99.93          2       1444          0          2
+                                               TAGMRun16LargePool        132          0          0          0   0.00          0          0          0          6
+                                               TAGMRun16SmallPool         44          0       1308       1307  99.92          5       1308          0          6
+                                                       RasterPort        704          8        853        850  99.65          3        853          0          2
+                                                    RasterSurface        300          0        853        852  99.88          3        853          0          2
+                                           RasterBinOpPaintServer        128 4294967293         48         47  97.92          1         48          0          2
+                                          RasterInvertPaintServer         68 4294967293          0          0   0.00          0          0          0          2
+                                       RasterTranslatePaintServer         76 4294967293          0          0   0.00          0          0          0          2
+                                      RasterPathPointsPaintServer        168          0       3112       3111  99.97          1       3112          0          2
+                                            RasterMaskPaintServer        100          0        447        446  99.78          1        447          0          2
+                                               TransRecOverflow32         12 4294967293          0          0   0.00          0          0          0          2
+                                               TransRecOverflow16          8 4294967293          0          0   0.00          0          0          0          2
+                                        RasterPathPaintServerIter        264          0          0          0   0.00          0          0          0          2
+                                         RasterShadingPaintServer       1236 4294967293         15         14  93.33          1         15          0          2
+                                        RasterConstantPaintServer         52 4294967293       1161       1159  99.83          2       1161          0          2
+                                 TransparencyGroupBasePaintServer         88 4294967293          0          0   0.00          0          0          0          2
+                               RasterTransparencyGroupPaintServer        112 4294967293          0          0   0.00          0          0          0          2
+                                            RasterARGBFloatMarker         84          0          0          0   0.00          0          0          0          2
+                                           RasterRGBFloat96Marker         84          0          0          0   0.00          0          0          0          2
+                                             RasterRGBFloatMarker         80          0          0          0   0.00          0          0          0          2
+                                               RasterCMYK32Marker         80          0          0          0   0.00          0          0          0          2
+                                           RasterRGBIndexedMarker        596          0          0          0   0.00          0          0          0          2
+                                                RasterRGB16Marker        140          0          0          0   0.00          0          0          0          2
+                                                 RasterARGBMarker         84          0         63         62  98.41          1         63          0          2
+                                                RasterRGB32Marker         84          0        789        788  99.87          3        789          0          2
+                                                RasterRGB24Marker         84          0          1          0   0.00          1          1          0          2
+                                                  RasterRGBMarker         80          0          0          0   0.00          0          0          0          2
+                                                RasterAlphaMarker         56          0        853        852  99.88          3        853          0          2
+                                    RasterDevicePathPaintServer32         72          0       1444       1443  99.93          2       1444          0          2
+                                    RasterDevicePathPaintServer16         72          0       1365       1364  99.93          5       1365          0          2
+                                         RasterPatternPaintServer        180 4294967293          0          0   0.00          0          0          0          2
+                                               PatternPaintServer        192          0          0          0   0.00          0          0          0          2
+                                                         PathBuff         16 4294967293          0          0   0.00          0          0          0          2
+                                                  PMPathAllocator       2048          0         54         53  98.15          9         54          0          2
+                                                PathCompoundPaint         24          0          6          5  83.33          1          6          0          2
+                                                    PathLeafPaint         20          0         12         11  91.67          2         12          0          2
+                                                         PathText        188          0       2100       2090  99.52        526       2100          9          2
+                                                        PathBinOp         72 4294967293          6          5  83.33          1          6          0          2
+                                               PathPoints2NoTypes         76          0          0          0   0.00          0          0          0          2
+                                               PathPoints6NoTypes        108          0       5227       5201  99.50       1337       5227         25          2
+                                                      PathPoints6        132          0         69         68  98.55          3         69          0          2
+                                                       PathPoints         60          0       1772       1771  99.94          5       1772          0          2
+                                                  OGLRingVBOEntry         20          0          0          0   0.00          0          0          0          2
+                                           RasterImagePaintServer        424 4294967293        503        502  99.80          1        503          0          2
+                                                 ImagePaintServer        100          0        503        502  99.80          1        503          0          2
+                                                     ImageElement         24          0          0          0   0.00          0          0          0          2
+                                                        ImageList         28          0          0          0   0.00          0          0          0          2
+                                                            Image        104          0        477        476  99.79        108        477          0          2
+                                                     GraphicState         12         32          0          0   0.00          0          0          0          2
+                                               GStateColorOptions         64          0          3          2  66.67          3          3          0          2
+                                                     RasterGState        364          0        853        852  99.88          1        853          0          2
+                                                        CTransfer         44          4          0          0   0.00          0          0          0          2
+                                                       BaseGState        348         32          0          0   0.00          0          0          0          2
+                                    GraphixToGStatePortGroupEntry         12       1024          0          0   0.00          0          0          0          2
+                                           ResourcePortGroupEntry         16       1024          0          0   0.00          0          0          0          2
+                                           GraphixRasterPortGroup        176         32       1840       1834  99.67          6       1840          0          2
+                                          RasterGraphicColorCache         44          0          0          0   0.00          0          0          0          2
+                                           RasterGraphicPathCache         16          0          0          0   0.00          0          0          0          2
+                                                OpenGLContextPool        192         32          0          0   0.00          0          0          0          2
+                                                     CPUPathCache         16          0          0          0   0.00          0          0          0          2
+                                                     GPUPathCache         56          0          0          0   0.00          0          0          0          2
+                                                  GPUClipElemPool         72         32          0          0   0.00          0          0          0          2
+                                               GraphixGEPortGroup        148         32          0          0   0.00          0          0          0          2
+                                            CapturePortGroupEntry          8       1024          0          0   0.00          0          0          0          2
+                                                GraphicGroupEntry         36         32          0          0   0.00          0          0          0          2
+                                                    GraphicCaches         16          0          0          0   0.00          0          0          0          2
+                                                GraphicBatchCache         24          0          0          0   0.00          0          0          0          2
+                                   ExtendedGraphicLeafBatchMatrix        124          0          0          0   0.00          0          0          0          2
+                                         ExtendedGraphicLeafBatch         96          0         80         78  97.50         40         80          1          2
+                                     ExtendedGraphicLeafOneMatrix         36          0        452        451  99.78          1        452          0          2
+                                ExtendedGraphicLeafOneMatrixAlpha         48          0          0          0   0.00          0          0          0          2
+                                          ExtendedGraphicLeafFull        108          0          0          0   0.00          0          0          0          2
+                                                 GraphicCacheList         16          0          0          0   0.00          0          0          0          2
+                                            GraphicMetadataGState         88          0          0          0   0.00          0          0          0          2
+                                              GraphicMetadataDict         96          0       1728       1556  90.05        864       1728        171          2
+                                             GraphicGroupStreamed        188          1          0          0   0.00          0          0          0          2
+                                                     GraphicGroup        172          0       1385       1374  99.21        690       1385         10          2
+                                                  GraphicLeafCtor        260          0       3643       3618  99.31       1285       3643         24          2
+                                                        BatchInfo         60          0       1379       1378  99.93          8       1379          0          2
+                                                    GlyphPathItem         96          0          0          0   0.00          0          0          0          2
+                                               TessellatePathItem        120          0          0          0   0.00          0          0          0          2
+                                              GPUQueueTextureItem         64          0          0          0   0.00          0          0          0          2
+                                                   GEAtlasTexture         32         20          0          0   0.00          0          0          0          2
+                                              GEAtlasTextureAlloc        456         20          0          0   0.00          0          0          0          2
+                                              ExtendedGStateEntry         36         16          0          0   0.00          0          0          0          2
+                                      ConvertColorSetupCache_Impl         12          8        853        850  99.65          3        853          0          2
+                                                 FullColorConvert        316          8        316        310  98.10          6        316          0          2
+                                                 ColorConvertInfo        616          8        316        310  98.10          6        316          0          2
+                                                       DevicePath         16 4294967293          0          0   0.00          0          0          0          2
+                                               DataSourceAccessor         56 4294967293          0          0   0.00          0          0          0          2
+                                              ConstantPaintServer         68          0       1677       1676  99.94         31       1677          0          2
+                                                          ImageGE        164         16          0          0   0.00          0          0          0          2
+                                              ColorConvertOptions        104          8       1725       1714  99.36         11       1725          2          2
+                                             ColorSpaceSeparation        156          8          0          0   0.00          0          0          0          2
+                                               ColorSpaceNChannel        332          8          1          0   0.00          1          1          0          2
+                                                       ColorSpace         84          8        842        201  23.87         74        842        625          2
+                                                   ColorSpaceList         36          0        790        789  99.87          2        790          0          2
+                                                ColorSpaceElement         24          0        790        789  99.87          2        790          0          2
+                                                      ChangedArea         40         12       1705       1701  99.77          4       1705          0          2
+                                            OGLSubPathCache_Glyph         52          0          0          0   0.00          0          0          0          2
+                                          OGLSubPathCache_Texture         64          0          0          0   0.00          0          0          0          2
+                                         GELeafCacheColorGeometry         40          0          0          0   0.00          0          0          0          2
+                                            GESubPathCache_NVPath         60          0          0          0   0.00          0          0          0          2
+                                          GESubPathCache_BezierAA         60          0          0          0   0.00          0          0          0          2
+                                                GELeafCacheRadial         12          0          0          0   0.00          0          0          0          2
+                                          GESubPathCache_StrokeAA         60          0          0          0   0.00          0          0          0          2
+                                         GELeafCacheColorGeometry         40          0          0          0   0.00          0          0          0          2
+                                           GELeafCacheColorRaster        128          0          0          0   0.00          0          0          0          2
+                                                 GELeafCacheAxial         76          0          0          0   0.00          0          0          0          2
+                                           GELeafCacheColorRaster        128          0          0          0   0.00          0          0          0          2
+                                          GESubPathCache_Geometry         60          0          0          0   0.00          0          0          0          2
+                                          GESubPathCache_Adaptive        284          0          0          0   0.00          0          0          0          2
+                                                 TriangleMesh_GPU         40          0          0          0   0.00          0          0          0          2
+                                              TriangleMeshVBO_GPU         40          0          0          0   0.00          0          0          0          2
+                                                  GPURingVBOEntry         20          0          0          0   0.00          0          0          0          2
+                                                GPULeafCacheAxial         76          0          0          0   0.00          0          0          0          2
+                                AdvancedGPU_SubPathCache_StrokeAA         60          0          0          0   0.00          0          0          0          2
+                                AdvancedGPU_SubPathCache_Geometry         60          0          0          0   0.00          0          0          0          2
+                                AdvancedGPU_SubPathCache_BezierAA         60          0          0          0   0.00          0          0          0          2
+                                AdvancedGPUSubPathCache_TextureDX         68          0          0          0   0.00          0          0          0          2
+                                  AdvancedGPUSubPathCache_GlyphDX         56          0          0          0   0.00          0          0          0          2
+                           AdvancedGPU_SubPathCache_CubicSplineAA         60          0          0          0   0.00          0          0          0          2
+                               AdvancedGPUNonOpaqueBatchDataCache         48          0          0          0   0.00          0          0          0          2
+                                    AdvancedGPUBatchMatricesCache         60          0          0          0   0.00          0          0          0          2
+                                                 SharedBezierPath         92          0       2959       2949  99.66        526       2959          9          2
+                                                  DictionaryEntry         36         16       1736        912  52.53        437       1736        808          2
+                                                       Dictionary         24          4       6030       5165  85.66        436       6030        861          2
